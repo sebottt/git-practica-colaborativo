@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Tareas - Práctica Git</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <header class="encabezado">
+      <h1>Gestor de Tareas</h1>
+      <p class="subtitulo">Práctica colaborativa con Git y GitHub</p>
+    </header>
+
+    <form id="form-tarea" class="formulario">
+      <input
+        type="text"
+        id="input-tarea"
+        placeholder="Escribe una nueva tarea..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Agregar</button>
+    </form>
+
+    <p id="resumen-tareas" class="resumen">Total de tareas: 0</p>
+
+    <ul id="lista-tareas" class="lista"></ul>
+
+    <footer id="pie-pagina" class="pie">
+      <p>Proyecto base - Equipo Git</p>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

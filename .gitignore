@@ -1,0 +1,8 @@
+# Archivos sensibles y de entorno (ejemplo sección 7 del manual)
+.env
+.env.local
+
+# Archivos del sistema operativo y logs
+.DS_Store
+Thumbs.db
+*.log
